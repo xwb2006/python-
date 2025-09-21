@@ -181,7 +181,7 @@ class SearchEngine:
         if not scores:
             return [], query_terms
             
-        # 根据BM25分数对文档进行降序排序
+        #根据BM25分数对文档进行降序排序
         sorted_docs = sorted(scores.items(), key=lambda item: item[1], reverse=True)
         
         results = []
